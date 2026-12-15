@@ -80,8 +80,4 @@
 
 <hr>
 
-<p><b>Demo &amp; Privacy</b></p>
 
-<ul>
-  <li>For privacy-safe demos on LinkedIn or GitHub, display sample portrait images on a phone/screen in front of the camera and record with <kbd>Win</kbd> + <kbd>Shift</kbd> + <kbd>S</kbd> or <kbd>Win</kbd> + <kbd>Alt</kbd> + <kbd>R</kbd>.</li>
-</ul>
